@@ -188,6 +188,38 @@
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style id="portfolio-visual-refresh">
+
+/* Portfolio visual refresh: presentation only */
+:focus-visible { outline: 3px solid var(--accent-2, var(--amber, #60a5fa)); outline-offset: 4px; }
+body { line-height: 1.55; }
+.panel { border-radius: 20px; box-shadow: 0 12px 32px rgba(0,0,0,.10); }
+.panel h2 { letter-spacing: .01em; }
+.field input, .field select, .field textarea { border-radius: 10px; }
+button, .tab-btn { transition: background-color .18s, border-color .18s, box-shadow .18s; }
+.tab-bar { gap: 8px; }
+.tab-btn { border-radius: 10px 10px 0 0; }
+.tab-btn.active { background: var(--card-2, var(--panel-2)); }
+header p { line-height: 1.65; }
+@media (max-width: 600px) { .panel { padding: 16px; border-radius: 15px; } }
+@media (prefers-reduced-motion: reduce) { button, a, .panel { transition: none !important; } }
+
+
+body { justify-content: flex-start; padding: clamp(20px,5vw,64px); }
+.apps { width: min(1120px,100%); display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,320px),1fr)); gap: 16px; }
+.apps > :not(.app) { grid-column: 1 / -1; }
+.apps-title { margin-bottom: 0; }
+.apps > .apps-title:first-of-type { font-size: clamp(2rem,5vw,3.5rem); letter-spacing: -.045em; text-transform: none; font-weight: 800; }
+.intro { padding: 20px 0 4px; }
+.intro p { max-width: 75ch; }
+.app { margin: 0; min-height: 150px; align-items: flex-start; padding: 24px; flex-wrap: wrap; box-shadow: 0 12px 30px #0002; }
+.app-info { min-width: 140px; }
+.app-icon { background: var(--hover); border: 1px solid var(--border); color: var(--accent-2); }
+.app:hover .app-icon { border-color: var(--accent); }
+.app-info h2 { letter-spacing: -.025em; }
+.arrow { align-self: center; }
+:root { --bg:#080c18; --card:#111a2c; --hover:#19243b; --border:#2b3b58; --accent:#67e8f9; --accent-2:#c4b5fd; --sub:#b7c5db; }
+</style>
 </head>
 <body>
 
